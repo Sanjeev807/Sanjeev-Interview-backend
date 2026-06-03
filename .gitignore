@@ -1,0 +1,20 @@
+# Environment and secrets
+.env
+
+# Dependencies
+node_modules/
+
+# Build and cache files
+dist/
+build/
+.cache/
+
+# Docker and CI artifacts
+*.log
+docker-compose.yml
+Dockerfile
+.github/
+
+# Temporary files
+*.tmp
+*.bak
